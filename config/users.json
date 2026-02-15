@@ -1,0 +1,12 @@
+{
+  "steven": {
+    "user_id": "steven",
+    "name": "Steven",
+    "phone": "+16055216257",
+    "email": "smlquest@gmail.com",
+    "location": "Sioux Falls, SD",
+    "interests": ["finance", "markets", "CFP", "technology", "philosophy"],
+    "x_handle": "@questionmarkesq",
+    "delivery_method": "imessage"
+  }
+}
